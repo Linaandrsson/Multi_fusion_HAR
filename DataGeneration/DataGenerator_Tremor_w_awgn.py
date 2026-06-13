@@ -1306,7 +1306,7 @@ if __name__ == "__main__":
         total_variants = len(augment_modes)
         
         print("\n" + "="*80)
-        print(f"🔄 GENERATING {total_variants} TREMOR VARIANTS")
+        print(f"GENERATING {total_variants} TREMOR VARIANTS")
         print("="*80)
         print(f"Base name: {base_name}_[mode]")
         print(f"Variants: {', '.join(augment_modes)}")
@@ -1322,15 +1322,15 @@ if __name__ == "__main__":
             generate_tremor_dataset(variant_name, augment_mode=mode, awgn_alpha=AWGN_ALPHA)
             
             print("\n" + "#"*80)
-            print(f"#  ✓ COMPLETED VARIANT {idx}/{total_variants}: {mode.upper()}")
+            print(f"#  COMPLETED VARIANT {idx}/{total_variants}: {mode.upper()}")
             print("#"*80 + "\n")
         
         print("\n" + "="*80)
-        print(f"✅ ALL {total_variants} TREMOR VARIANTS GENERATED SUCCESSFULLY")
+        print(f"ALL {total_variants} TREMOR VARIANTS GENERATED SUCCESSFULLY")
         print("="*80)
         print("Generated variants:")
         for mode in augment_modes:
-            print(f"  ✓ {base_name}_{mode}")
+            print(f"  {base_name}_{mode}")
         print("="*80 + "\n")
     else:
         # Generate only clean dataset (no tremor)
