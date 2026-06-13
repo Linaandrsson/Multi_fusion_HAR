@@ -1299,7 +1299,7 @@ if __name__ == "__main__":
         total_variants = len(augment_modes)
         
         print("\n" + "="*80)
-        print(f"🔄 GENERATING {total_variants} TREMOR VARIANTS")
+        print(f"GENERATING {total_variants} TREMOR VARIANTS")
         print("="*80)
         print(f"Base name: {base_name}_[mode]")
         print(f"Variants: {', '.join(augment_modes)}")
@@ -1318,7 +1318,7 @@ if __name__ == "__main__":
             print("#"*80 + "\n")
         
         print("\n" + "="*80)
-        print(f"✅ ALL {total_variants} TREMOR VARIANTS GENERATED SUCCESSFULLY")
+        print(f"ALL {total_variants} TREMOR VARIANTS GENERATED SUCCESSFULLY")
         print("="*80)
         print("Generated variants:")
         for mode in augment_modes:
